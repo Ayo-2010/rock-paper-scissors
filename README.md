@@ -2,6 +2,14 @@
 
 Play rock, paper, scissors against the computer.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Play to 3, 5 or 10 wins
